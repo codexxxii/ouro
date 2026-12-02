@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#18181b] text-[#d4d4d8];
+  }
+  ::selection {
+    @apply bg-zinc-700;
+  }
+}
